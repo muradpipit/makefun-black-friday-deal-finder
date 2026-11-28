@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Beacon — Black Friday &amp; Cyber Monday deals, checked 28 Nov 2026</title>
+<meta name="description" content="33 real Black Friday and Cyber Monday deals, each checked on 28 Nov 2026 at its store, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">&#9679;</span>
+      <span class="brand-name">Deal Beacon</span>
+      <span class="brand-tag">Black Friday &amp; Cyber Monday 2026</span>
+    </a>
+    <p class="brand-sub">Real deals, checked today — and an honest verdict on each one.</p>
+  </div>
+</header>
+
+<div class="toolbar wrap" id="toolbar">
+  <label class="field search-field">
+    <span class="field-label">Search</span>
+    <input id="search" type="search" placeholder="Try “AirPods”, “TV”, “LEGO”…">
+  </label>
+  <label class="field">
+    <span class="field-label">Category</span>
+    <select id="category"></select>
+  </label>
+  <label class="field">
+    <span class="field-label">Store</span>
+    <select id="store"></select>
+  </label>
+  <label class="field">
+    <span class="field-label">Discount</span>
+    <select id="discount">
+      <option value="0">Any discount</option>
+      <option value="20">20% off or more</option>
+      <option value="30">30% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+  </label>
+  <label class="field">
+    <span class="field-label">Sort by</span>
+    <select id="sort">
+      <option value="verdict">Best verdict first</option>
+      <option value="discount">Biggest discount</option>
+      <option value="savings">Biggest saving ($)</option>
+      <option value="price-asc">Price: low to high</option>
+      <option value="price-desc">Price: high to low</option>
+    </select>
+  </label>
+  <label class="check">
+    <input id="newlows" type="checkbox">
+    <span>New lowest prices only</span>
+  </label>
+</div>
+
+<p class="stats wrap" id="stats" aria-live="polite"></p>
+
+<main class="wrap" id="app"></main>
+
+<noscript>
+  <p class="wrap noscript-note">Deal Beacon needs JavaScript to search and filter the deals. The 33 deals,
+  their prices and store links are listed in the page's data file, app/data.js.</p>
+</noscript>
+
+<footer class="wrap">
+  <h2>How these deals were checked</h2>
+  <p>Every price on this page was read on <strong>28 November 2026</strong> in a deals source that names the
+  store — The Shortcut, TradingView / Benzinga, Popular Science, Product Bible, HomeStuffReviews, Mama Cheaps,
+  FreebieShark or FINCHANNEL — and the source is named on each deal. Prices change and stock runs out, so
+  check the store link before you buy. The verdict on each deal says whether it is really a deal:
+  <strong>New lowest price</strong> means the lowest price yet;
+  <strong>Strong price</strong> is a deep, real cut;
+  <strong>Routine sale</strong> is a modest or recurring discount;
+  <strong>Inflated “was” price</strong> means the list price was rarely paid — look at the sale price, not the percentage.</p>
+  <p>Black Friday was Friday 27 November 2026. Most sales run through Sunday 29 November; Cyber Monday is
+  Monday 30 November. Best Buy doorbusters mostly end Saturday 28 November.</p>
+  <p class="fine">Deal Beacon is an independent deal finder. It is not affiliated with Amazon, Best Buy, Walmart,
+  Target or any brand listed. “View at” links go to the store's own search for the product.</p>
+</footer>
+</body>
+</html>
